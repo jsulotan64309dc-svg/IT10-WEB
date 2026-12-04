@@ -19,6 +19,14 @@ body {
     margin: 0 auto;
 }
 
+.page-title {
+    grid-column: 1 / -1;
+    margin: 0 0 2px;
+    color: #fff;
+    font-size: clamp(28px, 4vw, 36px);
+    text-align: center;
+}
+
 .manhwa-card {
     position: relative;
     overflow: hidden;
