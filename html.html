@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let second = 10;
+
+        const timer = setInterval(function () {
+            console.log(second);
+            second--;
+
+            if (second < 0) {
+                console.log("Time is up!");
+                clearInterval(timer);
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
